@@ -4,6 +4,8 @@ This repository only holds the released versions of the Goal Planner Mac app. Go
 
 ## First-time install
 
+Goal Planner runs on Macs with Apple Silicon (M1, M2, M3 or later).
+
 1. Download **Goal-Planner-mac.zip** from the [download page](https://github.com/qijunlee88-art/goal-planner-releases/releases/tag/installer).
 2. Unzip it and drag **Goal Planner** into your **Applications** folder.
 3. Open **Terminal** and run this once (macOS blocks apps that are not from the App Store until you do):
